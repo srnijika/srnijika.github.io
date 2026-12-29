@@ -64,6 +64,6 @@ window.PORTFOLIO_DATA = {
   contatoLead: "Tem uma dica, uma oportunidade ou só quer trocar uma ideia sobre código? Me chame.",
 
   redes: [
-    { label: "GitHub", url: "https://github.com/katsuuzk" }
+    { label: "GitHub", url: "https://github.com/srnijika" }
   ]
 };
