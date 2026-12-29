@@ -283,6 +283,7 @@ p { margin: 0; }
 
 /* ====== Projetos ====== */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.filters:empty { display: none; }
 .filter-btn {
   padding: 8px 15px;
   border: 1px solid var(--border);
@@ -320,6 +321,27 @@ p { margin: 0; }
 .project-links { display: flex; gap: 16px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.86rem; font-weight: 600; }
 .project-links a { color: var(--accent); }
 .project-links a:hover { color: var(--accent-2); text-decoration: underline; }
+
+.empty-state {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 46px 40px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.empty-icon {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-2);
+}
+.empty-state h3 { font-size: 1.35rem; }
+.empty-state p { max-width: 620px; color: var(--text-muted); }
+.empty-state .btn { margin-top: 6px; }
 
 /* ====== Timeline ====== */
 .timeline { max-width: 780px; border-left: 2px solid var(--border); padding-left: 30px; }

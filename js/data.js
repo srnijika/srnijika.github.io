@@ -1,84 +1,67 @@
 /* ==========================================================================
    DADOS DO PORTFÓLIO — EDITE ESTE ARQUIVO PARA PERSONALIZAR O SITE
-   Substitua todos os valores entre aspas pelos seus dados reais.
+   Quando tiver projetos, preencha o array "projetos" abaixo.
    ========================================================================== */
 window.PORTFOLIO_DATA = {
   nome: "SrNijika",
   iniciais: "SN",
   tituloDocumento: "SrNijika | Portfólio",
-  descricaoMeta: "Portfólio de SrNijika — desenvolvedor(a) de software.",
-  badge: "Disponível para novos projetos",
+  descricaoMeta: "Portfólio de SrNijika — desenvolvedor(a) de software em formação contínua.",
+  badge: "Em aprendizado contínuo",
   role: "Desenvolvedor(a) de Software",
-  bio: "Escrevo código limpo e construo experiências web acessíveis, rápidas e bem resolvidas.",
+  bio: "Comecei a programar por curiosidade e gosto de entender como as coisas funcionam por baixo dos panos. Hoje construo base sólida em lógica e desenvolvimento web, praticando todo dia e buscando minha primeira oportunidade na área.",
 
   sobre: [
-    "Olá! Sou desenvolvedor(a) de software apaixonado(a) por transformar problemas complexos em soluções simples e úteis.",
-    "Trabalho com foco em qualidade de código, performance e acessibilidade, e gosto de aprender novas tecnologias construindo projetos reais."
+    "Olá, eu sou o SrNijika. Sei programar e estou em constante evolução: gosto de resolver problemas com código simples, legível e que funciona de verdade.",
+    "Este portfólio é o meu ponto de partida. Ele foi feito à mão, em HTML, CSS e JavaScript puro, e é o lugar onde vou documentar o que aprendo e publicar meus primeiros projetos. Se você tiver uma oportunidade, um desafio ou só quiser trocar uma ideia, pode me chamar."
   ],
 
   stats: [
-    { valor: "—", label: "Anos de experiência" },
-    { valor: "—", label: "Projetos concluídos" },
-    { valor: "100%", label: "Compromisso com qualidade" },
-    { valor: "∞", label: "Vontade de aprender" }
+    { valor: "∞", label: "Vontade de aprender" },
+    { valor: "01", label: "Portfólio feito do zero" },
+    { valor: "100%", label: "Código próprio" },
+    { valor: "0 → 1", label: "Primeiros projetos a caminho" }
   ],
 
   habilidades: [
-    { categoria: "Front-end", itens: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Acessibilidade"] },
-    { categoria: "Back-end", itens: ["Node.js", "Python", "REST APIs", "PostgreSQL", "SQLite"] },
-    { categoria: "Ferramentas", itens: ["Git", "GitHub", "Docker", "Figma", "CI/CD"] }
+    { categoria: "Fundamentos", itens: ["Lógica de programação", "Resolução de problemas", "Boas práticas"] },
+    { categoria: "Web", itens: ["HTML5", "CSS3", "JavaScript", "Acessibilidade"] },
+    { categoria: "Ferramentas", itens: ["Git", "GitHub", "GitHub Pages"] }
   ],
 
+  /* Adicione seus projetos aqui quando tiver. Exemplo:
   projetos: [
     {
-      nome: "Nome do Projeto 1",
-      descricao: "Descreva em uma ou duas frases o problema que o projeto resolve e qual foi o seu papel.",
-      tags: ["JavaScript", "CSS", "API"],
+      nome: "Nome do Projeto",
+      descricao: "O que o projeto faz e o que você aprendeu com ele.",
+      tags: ["JavaScript", "CSS"],
       categoria: "Web",
-      repo: "https://github.com/seu-usuario/projeto-1",
-      demo: "https://seu-usuario.github.io/projeto-1"
-    },
-    {
-      nome: "Nome do Projeto 2",
-      descricao: "Outro projeto relevante: tecnologias usadas, desafios superados e resultado obtido.",
-      tags: ["Python", "PostgreSQL"],
-      categoria: "Back-end",
-      repo: "https://github.com/seu-usuario/projeto-2",
-      demo: ""
-    },
-    {
-      nome: "Nome do Projeto 3",
-      descricao: "Um terceiro destaque para mostrar versatilidade e estilo de desenvolvimento.",
-      tags: ["React", "TypeScript"],
-      categoria: "Web",
-      repo: "https://github.com/seu-usuario/projeto-3",
+      repo: "https://github.com/katsuuzk/nome-do-projeto",
       demo: ""
     }
   ],
+  */
+  projetos: [],
+  projetosVazioTitulo: "Projetos em breve",
+  projetosVazioTexto: "Ainda não publiquei meus projetos, mas estou trabalhando nisso. Em breve você encontra aqui meus primeiros trabalhos — enquanto isso, pode ver minha atividade no GitHub.",
 
   experiencia: [
     {
-      periodo: "2024 — Atualmente",
-      cargo: "Seu Cargo",
-      organizacao: "Nome da Empresa",
-      descricao: "Principais responsabilidades, tecnologias e resultados alcançados."
+      periodo: "Em andamento",
+      cargo: "Desenvolvedor(a) em formação",
+      organizacao: "Estudo autônomo & prática",
+      descricao: "Aprendizado contínuo de programação, com foco em lógica, desenvolvimento web e boas práticas. Em busca da primeira experiência profissional para aplicar e evoluir esses conhecimentos."
     },
     {
-      periodo: "2022 — 2024",
-      cargo: "Cargo Anterior",
-      organizacao: "Nome da Empresa ou Projeto",
-      descricao: "O que você fez e o que aprendeu nessa etapa."
-    },
-    {
-      periodo: "2021 — 2022",
-      cargo: "Formação ou Curso",
-      organizacao: "Nome da Instituição",
-      descricao: "Curso, graduação ou certificação relevante."
+      periodo: "Hoje",
+      cargo: "Este portfólio",
+      organizacao: "Projeto próprio",
+      descricao: "Site estático criado do zero em HTML, CSS e JavaScript, com layout responsivo, tema claro/escuro e publicação via GitHub Pages."
     }
   ],
 
-  email: "seu@email.com",
-  contatoLead: "Tem uma ideia, uma vaga ou só quer trocar uma ideia? Me chame.",
+  email: "ddesert940",
+  contatoLead: "Tem uma dica, uma oportunidade ou só quer trocar uma ideia sobre código? Me chame.",
 
   redes: [
     { label: "GitHub", url: "https://github.com/katsuuzk" }

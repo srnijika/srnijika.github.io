@@ -89,6 +89,17 @@
 
   function renderProjetos(categoria) {
     const lista = categoria === "Todos" ? projetos : projetos.filter((p) => p.categoria === categoria);
+    if (!lista.length) {
+      projectsEl.innerHTML = `
+        <div class="empty-state reveal">
+          <span class="empty-icon" aria-hidden="true">{ &lt;/&gt; }</span>
+          <h3>${escapeHTML(data.projetosVazioTitulo || "Projetos em breve")}</h3>
+          <p>${escapeHTML(data.projetosVazioTexto || "Novos projetos em breve.")}</p>
+          ${(data.redes || []).length ? `<a class="btn btn-ghost" href="${escapeHTML(data.redes[0].url)}" target="_blank" rel="noopener noreferrer">Ver meu GitHub ↗</a>` : ""}
+        </div>`;
+      observarReveals();
+      return;
+    }
     projectsEl.innerHTML = lista.map((projeto, index) => {
       const links = [];
       if (projeto.repo) links.push(`<a href="${escapeHTML(projeto.repo)}" target="_blank" rel="noopener noreferrer">Código ↗</a>`);
@@ -108,9 +119,11 @@
     observarReveals();
   }
 
-  filtersEl.innerHTML = categorias.map((cat, i) =>
-    `<button class="filter-btn${i === 0 ? " active" : ""}" type="button" data-categoria="${escapeHTML(cat)}">${escapeHTML(cat)}</button>`
-  ).join("");
+  filtersEl.innerHTML = categorias.length > 1
+    ? categorias.map((cat, i) =>
+        `<button class="filter-btn${i === 0 ? " active" : ""}" type="button" data-categoria="${escapeHTML(cat)}">${escapeHTML(cat)}</button>`
+      ).join("")
+    : "";
 
   filtersEl.addEventListener("click", (event) => {
     const botao = event.target.closest(".filter-btn");
