@@ -6,7 +6,7 @@ Portfólio pessoal estático feito com **HTML, CSS e JavaScript puro**, pronto p
 
 Todos os textos, projetos, habilidades, experiências e links ficam em [`js/data.js`](js/data.js). Edite esse arquivo com seus dados e atualize o `<title>` / meta description se desejar (o script já sincroniza os metadados automaticamente a partir do `data.js`).
 
-Para trocar o ícone, substitua [`assets/favicon.svg`](assets/favicon.svg).
+Para trocar a foto de perfil, substitua [`assets/foto.jpg`](assets/foto.jpg) (ela também é usada como favicon). O ícone alternativo em [`assets/favicon.svg`](assets/favicon.svg) pode ser removido se não for usado.
 
 ## Visualizar localmente
 

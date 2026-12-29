@@ -5,6 +5,7 @@
 window.PORTFOLIO_DATA = {
   nome: "SrNijika",
   iniciais: "SN",
+  foto: "assets/foto.jpg",
   tituloDocumento: "SrNijika | Portfólio",
   descricaoMeta: "Portfólio de SrNijika — desenvolvedor(a) de software em formação contínua.",
   badge: "Em aprendizado contínuo",

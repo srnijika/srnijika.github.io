@@ -44,8 +44,14 @@
   document.querySelector('meta[property="og:title"]').setAttribute("content", document.title);
   document.querySelector('meta[property="og:description"]').setAttribute("content", data.descricaoMeta || "");
 
-  $("#brand-initials").textContent = data.iniciais || data.nome.slice(0, 2).toUpperCase();
   $("#brand-name").textContent = data.nome;
+  if (data.foto) {
+    document.querySelectorAll("[data-foto]").forEach((img) => {
+      img.src = data.foto;
+      img.alt = `Foto de perfil de ${data.nome}`;
+    });
+    document.querySelector('link[rel="icon"]').href = data.foto;
+  }
   $("#hero-badge").textContent = data.badge;
   $("#hero-name").textContent = data.nome;
   $("#hero-role").textContent = data.role;
