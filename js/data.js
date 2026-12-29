@@ -60,7 +60,7 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  email: "ddesert940",
+  email: "ddesert940@gmail.com",
   contatoLead: "Tem uma dica, uma oportunidade ou só quer trocar uma ideia sobre código? Me chame.",
 
   redes: [
